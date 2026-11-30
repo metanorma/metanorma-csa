@@ -16,7 +16,6 @@ gem "isodoc", "~> 3.7.4"
 gem "metanorma-mirror", github: "metanorma/metanorma-mirror", branch: "main"
 gem "metanorma-plugin-lutaml", github: "metanorma/metanorma-plugin-lutaml", branch: "main"
 gem "relaton", "~> 3.0"
-gem "relaton-render", "~> 3.0"
 gem "pubid", "~> 2.0"
 gem "lutaml-model", "~> 0.8" # relaton 3.x declares singular_tolerance (needs 0.8.113+)
 gem "sassc-embedded", "~> 1.80"
