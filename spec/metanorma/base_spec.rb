@@ -482,8 +482,8 @@ RSpec.describe Metanorma::Csa do
       :no-pdf:
     INPUT
     html = File.read("test.html", encoding: "utf-8")
-    expect(html).to match(%r[\bpre[^{]+\{[^}]+font-family: Space Mono;]m)
-    expect(html).to match(%r[ div[^{]+\{[^}]+font-family: Zapf Chancery;]m)
-    expect(html).to match(%r[h1, h2, h3, h4, h5, h6 \{[^}]+font-family: Comic Sans;]m)
+    expect(html).to match(%r[\bpre[^{]+\{[^}]+font-family: "?Space Mono"?;]m)
+    expect(html).to match(%r[ div[^{]+\{[^}]+font-family: "?Zapf Chancery"?;]m)
+    expect(html).to match(%r[h1, h2, h3, h4, h5, h6 \{[^}]+font-family: "?Comic Sans"?;]m)
   end
 end
